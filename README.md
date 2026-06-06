@@ -7,7 +7,7 @@
 <br/>
 
 [![Version](https://img.shields.io/badge/version-2.0.0-FF6F00?style=for-the-badge&logo=semver)](https://github.com/mulkymalikuldhrs/GlowPilot)
-[![Status](https://img.shields.io/badge/status-Production_Ready-brightgreen?style=for-the-badge)](https://github.com/mulkymalikuldhrs/GlowPilot)
+[![Status](https://img.shields.io/badge/status-In_Development-yellow?style=for-the-badge)](https://github.com/mulkymalikuldhrs/GlowPilot)
 [![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=for-the-badge&logo=next.js)](https://nextjs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Genkit AI](https://img.shields.io/badge/Genkit_AI-1.16-FF6F00?style=for-the-badge)](https://genkit.dev)
@@ -193,7 +193,7 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 **Mulky Malikul Dhaher**
 
 [![GitHub](https://img.shields.io/badge/GitHub-mulkymalikuldhrs-181717?style=flat&logo=github)](https://github.com/mulkymalikuldhrs)
-[![Email](https://img.shields.io/badge/Email-mulkymalikuldhaher@email.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:mulkymalikuldhaher@email.com)
+[![Email](https://img.shields.io/badge/Email-mulkymalikudhr@mail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:mulkymalikudhr@mail.com)
 
 ---
 
@@ -203,19 +203,19 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 > **⚠️ For Education Purpose Only**
 > This project is provided strictly for educational and research purposes. The authors and contributors assume **no responsibility or liability** for any damages, losses, or risks arising from the use of this software. **We do not bear any responsibility or risk** for how this software is used. GlowPilot is not a substitute for professional medical advice, diagnosis, or treatment.
-> **Contact:** Mulky Malikul Dhaher | mulkymalikuldhaher@email.com
+> **Contact:** Mulky Malikul Dhaher | mulkymalikudhr@mail.com
 
 ### 🇮🇩 Bahasa Indonesia
 
 > **⚠️ Hanya untuk Tujuan Pendidikan**
 > Proyek ini disediakan secara ketat untuk tujuan pendidikan dan penelitian. Penulis dan kontributor **tidak bertanggung jawab atau berkewajiban** atas kerusakan, kerugian, atau risiko yang timbul dari penggunaan perangkat lunak ini. **Kami tidak menanggung tanggung jawab atau risiko** apa pun untuk penggunaan perangkat lunak ini. GlowPilot bukan pengganti nasihat, diagnosis, atau perawatan medis profesional.
-> **Kontak:** Mulky Malikul Dhaher | mulkymalikuldhaher@email.com
+> **Kontak:** Mulky Malikul Dhaher | mulkymalikudhr@mail.com
 
 ### 🇨🇳 中文
 
 > **⚠️ 仅供教育目的**
 > 本项目严格仅供教育和研究目的提供。作者和贡献者对因使用本软件而产生的任何损害、损失或风险**不承担任何责任或义务**。**我们不承担任何责任或风险**对于本软件的使用方式。GlowPilot不能替代专业的医疗建议、诊断或治疗。
-> **联系方式:** Mulky Malikul Dhaher | mulkymalikuldhaher@email.com
+> **联系方式:** Mulky Malikul Dhaher | mulkymalikudhr@mail.com
 
 ---
 
