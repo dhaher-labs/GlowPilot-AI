@@ -80,6 +80,10 @@ Built with TypeScript and powered by advanced vision-language models, GlowPilot 
 
 ```bash
 # Clone the repository
+
+<!-- AUTO-PACKAGE-BADGES:START -->
+
+<!-- AUTO-PACKAGE-BADGES:END -->
 git clone https://github.com/mulkymalikuldhrs/GlowPilot.git
 cd GlowPilot
 
