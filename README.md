@@ -1,228 +1,166 @@
+<!-- BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0a14,50:2d1428,100:401e3c&fontColor=f9a8d4&descColor=fb7185&height=220&section=header&text=GlowPilot&fontSize=70&desc=AI%20Virtual%20Dermatology%20Platform&animation=fadeIn" />
+
+<!-- TYPING SVG -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=F9A8D4&center=true&vCenter=true&width=600&lines=AI-Powered+Skin+Analysis;Virtual+Dermatology+Assistant;Personalized+Skincare+Insights;Not+a+Medical+Diagnosis+%E2%9A%95%EF%B8%8F" alt="Typing SVG" />
+  </a>
+</div>
+
+<br/>
+
+<!-- BADGES -->
 <div align="center">
 
-<a href="https://github.com/mulkymalikuldhrs/GlowPilot">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=FF6F00&center=true&vCenter=true&multiline=false&repeat=true&width=500&height=50&lines=GlowPilot+Copilot;AI+Dermatology+Platform;Skin+Care+%E2%80%A2+AI+%E2%80%A2+Beauty" alt="Typing SVG" />
-</a>
-
-<br/>
-
-[![Version](https://img.shields.io/badge/version-2.0.0-FF6F00?style=for-the-badge&logo=semver)](https://github.com/mulkymalikuldhrs/GlowPilot)
-[![Status](https://img.shields.io/badge/status-In_Development-yellow?style=for-the-badge)](https://github.com/mulkymalikuldhrs/GlowPilot)
-[![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=for-the-badge&logo=next.js)](https://nextjs.org)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Genkit AI](https://img.shields.io/badge/Genkit_AI-1.16-FF6F00?style=for-the-badge)](https://genkit.dev)
-[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/mulkymalikuldhrs/GlowPilot?style=for-the-badge&logo=github&color=yellow)](https://github.com/mulkymalikuldhrs/GlowPilot/stargazers)
-
-<br/>
-
-**AI-powered virtual dermatology platform that analyzes skin conditions via chat, voice, or photo and provides personalized skincare recommendations.**
-
-[🐛 Report Bug](https://github.com/mulkymalikuldhrs/GlowPilot/issues) &bull; [✨ Request Feature](https://github.com/mulkymalikuldhrs/GlowPilot/issues) &bull; [🤝 Contribute](CONTRIBUTING.md)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
+[![OpenAI](https://img.shields.io/badge/OpenAI-Vision-412991?style=for-the-badge&logo=openai&logoColor=white)](https://openai.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](./LICENSE)
 
 </div>
 
 ---
 
-## 🇬🇧 English
+## Overview
 
-### ✨ Overview
+**GlowPilot** is an AI-powered virtual dermatology platform that helps users understand their skin health through intelligent image analysis. Upload photos of skin concerns, and the AI assistant provides educational information about potential conditions, skincare recommendations, and guidance on when to seek professional care.
 
-GlowPilot Copilot redefines the way users interact with skincare. By leveraging Google Genkit AI and Firebase, it delivers an intelligent, conversational dermatology experience that adapts to each user's unique skin profile. The platform provides AI-powered diagnosis through text, voice, and image inputs, and generates personalized AM/PM skincare routines complete with product recommendations and e-commerce search links.
+Built with TypeScript and powered by advanced vision-language models, GlowPilot makes preliminary skin health information accessible — while always emphasizing that AI analysis is **not** a substitute for professional dermatological diagnosis.
 
-> **Note:** GlowPilot is not a replacement for medical dermatologists; it serves as an educational and advisory tool.
+## Features
 
-### 🏗️ Architecture
+### AI Skin Analysis
+- Image-based skin condition identification with confidence scoring
+- Multi-condition detection from single image uploads
+- Comparison tracking over time to monitor changes
+- Detailed breakdown of visual characteristics detected
 
-```
-┌────────────────────────────────────────────────────────────┐
-│                  GlowPilot Architecture                     │
-├────────────────────────────────────────────────────────────┤
-│                                                            │
-│  ┌──────────┐    ┌──────────────┐    ┌──────────────────┐ │
-│  │  Next.js │    │   Genkit     │    │   Firebase       │ │
-│  │  Frontend│───▶│   AI Engine  │───▶│   Backend        │ │
-│  │  (React) │    │  (8 Flows)   │    │  (Auth + Store)  │ │
-│  └──────────┘    └──────────────┘    └──────────────────┘ │
-│       │                  │                    │            │
-│       ▼                  ▼                    ▼            │
-│  ┌──────────┐    ┌──────────────┐    ┌──────────────────┐ │
-│  │ Glass/Aurora│  │  Product     │    │  User Profiles   │ │
-│  │    UI      │    │  Recommender │    │  & Progress      │ │
-│  └──────────┘    └──────────────┘    └──────────────────┘ │
-│                                                            │
-└────────────────────────────────────────────────────────────┘
-```
+### Intelligent Consultation
+- Conversational AI assistant for follow-up questions
+- Context-aware responses based on your analysis history
+- Skincare routine recommendations tailored to skin type
+- Product ingredient analysis and interaction warnings
 
-### 🎯 Features
+### Privacy & Security
+- All images processed with privacy-first architecture
+- No permanent storage of user photos without explicit consent
+- End-to-end encryption for data in transit
+- User-controlled data deletion
 
-| Feature | Description |
-|---------|-------------|
-| 🤖 **AI Dermatologist** | Chat-based diagnosis using text, voice, or photo input |
-| 🎙️ **Voice Chat** | Speech-to-text & text-to-speech integration |
-| 🛍️ **Product Comparison** | AI-powered product comparison by price, rating, ingredients |
-| 🌅 **AM/PM Routines** | Personalized skincare routine generation |
-| 📊 **Progress Tracking** | Track routine adherence and improvements |
-| 🪟 **Glassmorphism UI** | Futuristic glass design with aurora animations |
-| 🌓 **Light/Dark Mode** | Theme switching with language toggle |
-| 🔐 **Firebase Auth** | Google login integration |
-| 🔒 **Route Protection** | Middleware-based auth guards for protected pages |
-| 🔄 **API Key Rotation** | Round-robin Gemini API key rotation for reliability |
+### Health Tracking
+- Skin health timeline and progression tracking
+- Trigger pattern identification (diet, weather, stress)
+- Medication and treatment logging
+- Reminders for follow-up checks and dermatologist visits
 
-### 🚀 Quick Start
+### Educational Resources
+- Condition-specific educational content
+- Skincare ingredient database
+- UV index integration and sun protection guidance
+- Dermatologist directory integration
+
+## Honest Notes
+
+> **Critical information about GlowPilot:**
+
+- **Not a Medical Diagnosis** — GlowPilot provides educational information and AI-generated insights. It is **not** a medical device and does not provide medical diagnoses. Always consult a qualified dermatologist for actual diagnosis and treatment.
+- **AI May Misidentify Conditions** — Skin conditions can look similar to both AI and human eyes. The AI may incorrectly identify or miss conditions entirely. A misidentification could delay proper treatment.
+- **No Replacement for Professional Care** — This tool is designed to supplement, not replace, professional dermatological care. If you have a concerning skin condition, see a dermatologist.
+- **Bias Limitations** — AI models may perform differently across skin tones and types. We continuously work to improve equity but disparities may exist.
+- **Emergency Conditions** — If you notice rapidly changing skin lesions, unusual moles, or signs of infection, seek immediate medical attention. Do not wait for AI analysis.
+
+## Quick Start
+
+### Prerequisites
+- Node.js 18+
+- OpenAI API key (for vision model access)
+
+### Installation
 
 ```bash
 # Clone the repository
 git clone https://github.com/mulkymalikuldhrs/GlowPilot.git
+cd GlowPilot
 
 # Install dependencies
-cd GlowPilot && npm install
+npm install
 
-# Set up environment
-cp .env.example .env.local
-# Edit .env.local with your Firebase and Gemini API keys
-
-# Start development server
-npm run dev
+# Configure environment
+cp .env.example .env
 ```
 
-### 🔧 Environment Setup
+### Configuration
 
-See `.env.example` for all required environment variables. Key requirements:
+Edit `.env`:
+```env
+OPENAI_API_KEY=your_openai_api_key
+NEXT_PUBLIC_APP_URL=http://localhost:3000
+DATABASE_URL=your_database_url
+```
 
-| Variable | Description | Required |
-|----------|-------------|----------|
-| `NEXT_PUBLIC_FIREBASE_API_KEY` | Firebase Web API Key | ✅ Yes |
-| `NEXT_PUBLIC_FIREBASE_PROJECT_ID` | Firebase Project ID | ✅ Yes |
-| `GEMINI_API_KEY` | Google Gemini API Key (comma-separated for rotation) | ✅ Yes |
-| `STRIPE_SECRET_KEY` | Stripe Secret Key (for payments) | ❌ Optional |
-| `STRIPE_WEBHOOK_SECRET` | Stripe Webhook Signing Secret | ❌ Optional |
-
----
-
-## 🇮🇩 Bahasa Indonesia
-
-### ✨ Gambaran Umum
-
-GlowPilot Copilot mendefinisikan ulang cara pengguna berinteraksi dengan perawatan kulit. Dengan memanfaatkan Google Genkit AI dan Firebase, platform ini menghadirkan pengalaman dermatologi percakapan yang cerdas dan beradaptasi dengan profil kulit unik setiap pengguna. Platform menyediakan diagnosis bertenaga AI melalui teks, suara, dan gambar, serta menghasilkan rutinitas perawatan kulit AM/PM yang dipersonalisasi.
-
-> **Catatan:** GlowPilot bukan pengganti dokter kulit medis; ini berfungsi sebagai alat edukasi dan saran.
-
-### 🎯 Fitur Utama
-
-| Fitur | Deskripsi |
-|-------|-----------|
-| 🤖 **Dokter Kulit AI** | Diagnosis berbasis chat menggunakan teks, suara, atau foto |
-| 🎙️ **Obrolan Suara** | Integrasi speech-to-text dan text-to-speech |
-| 🛍️ **Perbandingan Produk** | Perbandingan produk berdasarkan harga, rating, bahan |
-| 🌅 **Rutinitas AM/PM** | Pembuatan rutinitas perawatan kulit yang dipersonalisasi |
-| 📊 **Pelacakan Progres** | Lacak kepatuhan rutinitas dan perbaikan |
-| 🪟 **UI Glassmorphism** | Desain kaca futuristik dengan animasi aurora |
-| 🌓 **Mode Terang/Gelap** | Perpindahan tema dengan saklar bahasa |
-| 🔒 **Perlindungan Rute** | Penjaga autentikasi berbasis middleware |
-| 🔄 **Rotasi Kunci API** | Rotasi kunci API Gemini round-robin untuk keandalan |
-
-### 🚀 Mulai Cepat
+### Running
 
 ```bash
-git clone https://github.com/mulkymalikuldhrs/GlowPilot.git
-cd GlowPilot && npm install
-cp .env.example .env.local
-# Edit .env.local dengan kunci Firebase dan Gemini API Anda
+# Development
 npm run dev
+
+# Production build
+npm run build && npm start
 ```
 
----
+Visit `http://localhost:3000` to start using GlowPilot.
 
-## 🇨🇳 中文
+## Project Structure
 
-### ✨ 概述
-
-GlowPilot Copilot 重新定义了用户与护肤的互动方式。通过利用 Google Genkit AI 和 Firebase，它提供了一种智能的、对话式的皮肤科体验，能够适应每位用户独特的皮肤状况。平台通过文字、语音和图像输入提供AI驱动的诊断，并生成个性化的早晚护肤方案。
-
-> **注意：** GlowPilot 不是医疗皮肤科医生的替代品；它作为教育和咨询工具。
-
-### 🎯 主要功能
-
-| 功能 | 描述 |
-|------|------|
-| 🤖 **AI皮肤科医生** | 基于聊天的诊断，支持文字、语音或照片输入 |
-| 🎙️ **语音聊天** | 语音转文字和文字转语音集成 |
-| 🛍️ **产品比较** | 按价格、评分、成分进行AI驱动的产品比较 |
-| 🌅 **早晚护肤方案** | 个性化护肤方案生成 |
-| 📊 **进度追踪** | 追踪护肤方案执行情况和改善 |
-| 🪟 **玻璃拟态UI** | 未来感玻璃设计与极光动画 |
-| 🌓 **明暗模式** | 主题切换与语言切换 |
-| 🔒 **路由保护** | 基于中间件的身份验证守卫 |
-| 🔄 **API密钥轮换** | Gemini API密钥轮询轮换，提高可靠性 |
-
-### 🚀 快速开始
-
-```bash
-git clone https://github.com/mulkymalikuldhrs/GlowPilot.git
-cd GlowPilot && npm install
-cp .env.example .env.local
-# 使用您的Firebase和Gemini API密钥编辑.env.local
-npm run dev
+```
+GlowPilot/
+├── src/
+│   ├── app/              # Next.js app router
+│   ├── components/       # UI components
+│   │   ├── analysis/     # Skin analysis views
+│   │   ├── chat/         # AI consultation interface
+│   │   └── tracking/     # Health tracking components
+│   ├── lib/
+│   │   ├── ai/           # AI model integration
+│   │   ├── analysis/     # Image processing pipeline
+│   │   └── privacy/      # Data privacy utilities
+│   └── types/            # TypeScript type definitions
+├── public/               # Static assets
+└── tests/                # Test suites
 ```
 
----
+## Contributing
 
-## 🛠️ Tech Stack
+We welcome contributions, especially in:
 
-| Technology | Purpose |
-|-----------|---------|
-| ![Next.js](https://img.shields.io/badge/Next.js-15-000000?logo=next.js) | Framework |
-| ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white) | Type Safety |
-| ![Genkit AI](https://img.shields.io/badge/Genkit_AI-1.16-FF6F00) | AI Engine |
-| ![Firebase](https://img.shields.io/badge/Firebase-Auth+Store-FFCA28?logo=firebase) | Backend |
-| ![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?logo=tailwindcss&logoColor=white) | Styling |
-| ![shadcn/ui](https://img.shields.io/badge/shadcn-UI-000000) | Components |
-| ![Vitest](https://img.shields.io/badge/Vitest-2.0-6E9F18) | Testing |
+1. **Accuracy improvements** — Better prompting, model fine-tuning
+2. **Accessibility** — Making the platform usable for all abilities
+3. **Skin tone equity** — Helping reduce bias in analysis results
+4. **Localization** — Translating the platform for global access
 
-## 🤝 Contributing
+Please fork, create a feature branch, and submit a pull request with a clear description.
 
-Contributions are welcome! Please read our [Contributing Guide](CONTRIBUTING.md) for details. We welcome pull requests, bug reports, and feature suggestions from the community.
+## Disclaimer
 
-## 📄 License
+**GlowPilot is not a medical device and does not provide medical diagnoses.** The AI-generated information is for educational purposes only and should not be used as the basis for medical decisions. Always consult with a qualified healthcare professional or dermatologist for diagnosis and treatment of skin conditions. The authors assume no liability for any health decisions made based on information provided by this platform.
 
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+## License
 
-## 👤 Author & Contact
+This project is licensed under the **MIT License** — see the [LICENSE](./LICENSE) file for details.
 
-**Mulky Malikul Dhaher**
-
-[![GitHub](https://img.shields.io/badge/GitHub-mulkymalikuldhrs-181717?style=flat&logo=github)](https://github.com/mulkymalikuldhrs)
-[![Email](https://img.shields.io/badge/Email-mulkymalikudhr@mail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:mulkymalikudhr@mail.com)
-
----
-
-## ⚠️ Disclaimer
-
-### 🇬🇧 English
-
-> **⚠️ For Education Purpose Only**
-> This project is provided strictly for educational and research purposes. The authors and contributors assume **no responsibility or liability** for any damages, losses, or risks arising from the use of this software. **We do not bear any responsibility or risk** for how this software is used. GlowPilot is not a substitute for professional medical advice, diagnosis, or treatment.
-> **Contact:** Mulky Malikul Dhaher | mulkymalikudhr@mail.com
-
-### 🇮🇩 Bahasa Indonesia
-
-> **⚠️ Hanya untuk Tujuan Pendidikan**
-> Proyek ini disediakan secara ketat untuk tujuan pendidikan dan penelitian. Penulis dan kontributor **tidak bertanggung jawab atau berkewajiban** atas kerusakan, kerugian, atau risiko yang timbul dari penggunaan perangkat lunak ini. **Kami tidak menanggung tanggung jawab atau risiko** apa pun untuk penggunaan perangkat lunak ini. GlowPilot bukan pengganti nasihat, diagnosis, atau perawatan medis profesional.
-> **Kontak:** Mulky Malikul Dhaher | mulkymalikudhr@mail.com
-
-### 🇨🇳 中文
-
-> **⚠️ 仅供教育目的**
-> 本项目严格仅供教育和研究目的提供。作者和贡献者对因使用本软件而产生的任何损害、损失或风险**不承担任何责任或义务**。**我们不承担任何责任或风险**对于本软件的使用方式。GlowPilot不能替代专业的医疗建议、诊断或治疗。
-> **联系方式:** Mulky Malikul Dhaher | mulkymalikudhr@mail.com
-
----
+## Author
 
 <div align="center">
 
-Made with ❤️ by Mulky Malikul Dhaher
+**Mulky Malikul Dhaher**
 
-**For Education Purpose Only**
+[![GitHub](https://img.shields.io/badge/GitHub-mulkymalikuldhrs-181717?style=flat-square&logo=github)](https://github.com/mulkymalikuldhrs)
+[![Email](https://img.shields.io/badge/Email-mulkymalikudhr@mail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mulkymalikudhr@mail.com)
 
 </div>
+
+---
+
+<!-- FOOTER BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0a14,50:2d1428,100:401e3c&fontColor=f9a8d4&descColor=fb7185&height=120&section=footer&text=&fontSize=0" />
