@@ -254,6 +254,10 @@ git clone https://github.com/mulkymalikuldhrs/GlowPilot.git
 cd GlowPilot
 
 # Install dependencies
+
+<!-- AUTO-PACKAGE-BADGES:START -->
+
+<!-- AUTO-PACKAGE-BADGES:END -->
 npm install
 
 # Configure environment
