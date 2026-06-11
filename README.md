@@ -1,7 +1,7 @@
-<!-- BANNER -->
+<img src="docs/banner.png" width="100%">
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0a14,50:2d1428,100:401e3c&fontColor=f9a8d4&descColor=fb7185&height=220&section=header&text=GlowPilot&fontSize=70&desc=AI%20Virtual%20Dermatology%20Platform&animation=fadeIn" />
 
-<!-- TYPING SVG -->
 <div align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=F9A8D4&center=true&vCenter=true&width=600&lines=AI-Powered+Skin+Analysis;Virtual+Dermatology+Assistant;Personalized+Skincare+Insights;Not+a+Medical+Diagnosis+%E2%9A%95%EF%B8%8F" alt="Typing SVG" />
@@ -10,7 +10,6 @@
 
 <br/>
 
-<!-- BADGES -->
 <div align="center">
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -42,7 +41,7 @@ Built with TypeScript and powered by advanced vision-language models, GlowPilot 
 - Skincare routine recommendations tailored to skin type
 - Product ingredient analysis and interaction warnings
 
-### Privacy & Security
+### Privacy and Security
 - All images processed with privacy-first architecture
 - No permanent storage of user photos without explicit consent
 - End-to-end encryption for data in transit
@@ -69,70 +68,6 @@ Built with TypeScript and powered by advanced vision-language models, GlowPilot 
 - **No Replacement for Professional Care** — This tool is designed to supplement, not replace, professional dermatological care. If you have a concerning skin condition, see a dermatologist.
 - **Bias Limitations** — AI models may perform differently across skin tones and types. We continuously work to improve equity but disparities may exist.
 - **Emergency Conditions** — If you notice rapidly changing skin lesions, unusual moles, or signs of infection, seek immediate medical attention. Do not wait for AI analysis.
-
-## Quick Start
-
-### Prerequisites
-- Node.js 18+
-- OpenAI API key (for vision model access)
-
-### Installation
-
-```bash
-# Clone the repository
-
-<!-- AUTO-PACKAGE-BADGES:START -->
-
-<!-- AUTO-PACKAGE-BADGES:END -->
-git clone https://github.com/mulkymalikuldhrs/GlowPilot.git
-cd GlowPilot
-
-# Install dependencies
-npm install
-
-# Configure environment
-cp .env.example .env
-```
-
-### Configuration
-
-Edit `.env`:
-```env
-OPENAI_API_KEY=your_openai_api_key
-NEXT_PUBLIC_APP_URL=http://localhost:3000
-DATABASE_URL=your_database_url
-```
-
-### Running
-
-```bash
-# Development
-npm run dev
-
-# Production build
-npm run build && npm start
-```
-
-Visit `http://localhost:3000` to start using GlowPilot.
-
-## Project Structure
-
-```
-GlowPilot/
-├── src/
-│   ├── app/              # Next.js app router
-│   ├── components/       # UI components
-│   │   ├── analysis/     # Skin analysis views
-│   │   ├── chat/         # AI consultation interface
-│   │   └── tracking/     # Health tracking components
-│   ├── lib/
-│   │   ├── ai/           # AI model integration
-│   │   ├── analysis/     # Image processing pipeline
-│   │   └── privacy/      # Data privacy utilities
-│   └── types/            # TypeScript type definitions
-├── public/               # Static assets
-└── tests/                # Test suites
-```
 
 ## Visual Architecture
 
@@ -280,7 +215,7 @@ flowchart LR
     end
 
     subgraph Compare["📊 Comparison"]
-        D --> E[Compare with Previous<br/>Week-over-Week"]
+        D --> E[Compare with Previous<br/>Week-over-Week]
         E --> F[Detect Changes<br/>Improvement / Worsening]
         F --> G[Trigger Pattern<br/>Identification]
     end
@@ -305,6 +240,65 @@ flowchart LR
 > **Implementation Note:** GlowPilot has the most complete implementation among these projects — the Next.js frontend, Genkit AI flows, Firebase integration, and chat system are all functional. However, the AI analysis is educational only and should never replace professional dermatological care.
 
 ---
+
+## Quick Start
+
+### Prerequisites
+- Node.js 18+
+- OpenAI API key (for vision model access)
+
+### Installation
+
+```bash
+git clone https://github.com/mulkymalikuldhrs/GlowPilot.git
+cd GlowPilot
+
+# Install dependencies
+npm install
+
+# Configure environment
+cp .env.example .env
+```
+
+### Configuration
+
+Edit `.env`:
+```env
+OPENAI_API_KEY=your_openai_api_key
+NEXT_PUBLIC_APP_URL=http://localhost:3000
+DATABASE_URL=your_database_url
+```
+
+### Running
+
+```bash
+# Development
+npm run dev
+
+# Production build
+npm run build && npm start
+```
+
+Visit `http://localhost:3000` to start using GlowPilot.
+
+## Project Structure
+
+```
+GlowPilot/
+├── src/
+│   ├── app/              # Next.js app router
+│   ├── components/       # UI components
+│   │   ├── analysis/     # Skin analysis views
+│   │   ├── chat/         # AI consultation interface
+│   │   └── tracking/     # Health tracking components
+│   ├── lib/
+│   │   ├── ai/           # AI model integration
+│   │   ├── analysis/     # Image processing pipeline
+│   │   └── privacy/      # Data privacy utilities
+│   └── types/            # TypeScript type definitions
+├── public/               # Static assets
+└── tests/                # Test suites
+```
 
 ## Contributing
 
@@ -338,5 +332,4 @@ This project is licensed under the **MIT License** — see the [LICENSE](./LICEN
 
 ---
 
-<!-- FOOTER BANNER -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0a14,50:2d1428,100:401e3c&fontColor=f9a8d4&descColor=fb7185&height=120&section=footer&text=&fontSize=0" />
