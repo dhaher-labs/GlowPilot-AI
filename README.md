@@ -1,4 +1,3 @@
-<img src="docs/banner.png" width="100%">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0a14,50:2d1428,100:401e3c&fontColor=f9a8d4&descColor=fb7185&height=220&section=header&text=GlowPilot&fontSize=70&desc=AI%20Virtual%20Dermatology%20Platform&animation=fadeIn" />
 
