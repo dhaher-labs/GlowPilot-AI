@@ -134,6 +134,178 @@ GlowPilot/
 └── tests/                # Test suites
 ```
 
+## Visual Architecture
+
+### AI Vision Pipeline
+
+```mermaid
+flowchart LR
+    subgraph Upload["1️⃣ Upload"]
+        A[User Captures Photo] --> B[Image Validation]
+        B --> C{Valid Image?}
+        C -->|No| D[❌ Reject + Guidance]
+        C -->|Yes| E[Preprocess Image<br/>Resize + Normalize]
+    end
+
+    subgraph Analyze["2️⃣ AI Analysis"]
+        E --> F[Genkit AI Flow]
+        F --> G[Vision-Language Model<br/>Multi-condition Detection]
+        G --> H[Condition Identification]
+        H --> I[Visual Characteristic Breakdown]
+    end
+
+    subgraph Score["3️⃣ Confidence Scoring"]
+        I --> J[Calculate Confidence<br/>Per Condition]
+        J --> K{Confidence Level?}
+        K -->|High| L[✅ Show Analysis]
+        K -->|Medium| M[⚠️ Show + Caution]
+        K -->|Low| N[🔍 Suggest Dermatologist]
+    end
+
+    subgraph FollowUp["4️⃣ Chat Follow-Up"]
+        L --> O[AI Consultation Chat]
+        M --> O
+        N --> O
+        O --> P[Context-Aware Responses<br/>Based on Analysis History]
+        P --> Q[Skincare Recommendations<br/>Product Suggestions]
+    end
+
+    style Upload fill:#1a0a14,stroke:#f9a8d4,color:#fce7f3
+    style Analyze fill:#2d1428,stroke:#fb7185,color:#fce7f3
+    style Score fill:#401e3c,stroke:#f9a8d4,color:#fce7f3
+    style FollowUp fill:#2d1428,stroke:#fb7185,color:#fce7f3
+```
+
+### Skin Analysis Flow — Genkit AI Pipeline
+
+```mermaid
+flowchart TB
+    subgraph Input["📸 User Input"]
+        A[Skin Image Upload] --> B[Onboarding Data<br/>Skin Type / Concerns / History]
+    end
+
+    subgraph GenkitFlows["🧠 Genkit AI Flows"]
+        B --> C[skin-condition-diagnosis<br/>Primary condition detection]
+        B --> D[conversational-diagnosis<br/>Follow-up Q&A flow]
+        B --> E[anti-aging-flow<br/>Aging analysis + recommendations]
+        B --> F[skin-nutrition-flow<br/>Nutrition-based skin advice]
+        B --> G[product-comparison<br/>Product matching + comparison]
+        B --> H[catalog-flow<br/>Product catalog search]
+    end
+
+    subgraph Schemas["📋 Structured Output Schemas"]
+        C --> S1[SkinConditionDiagnosisSchema]
+        D --> S2[ConversationalDiagnosisSchema]
+        E --> S3[AntiAgingSchema]
+        F --> S4[SkinNutritionSchema]
+        G --> S5[ProductComparisonSchema]
+        H --> S6[CatalogSchema]
+    end
+
+    subgraph Tools["🔧 AI Tools"]
+        S6 --> T1[product-catalog-tool<br/>Product database lookup]
+    end
+
+    subgraph Output["📊 Results"]
+        S1 --> O1[Condition Report<br/>+ Confidence Score]
+        S2 --> O2[Chat Responses<br/>+ Context]
+        S3 --> O3[Aging Assessment<br/>+ Routine]
+        S4 --> O4[Nutrition Plan<br/>+ Supplements]
+        S5 --> O5[Product Comparison<br/>+ Ratings]
+    end
+
+    style Input fill:#1a0a14,stroke:#f9a8d4,color:#fce7f3
+    style GenkitFlows fill:#2d1428,stroke:#fb7185,color:#fce7f3
+    style Schemas fill:#401e3c,stroke:#f9a8d4,color:#fce7f3
+    style Tools fill:#2d1428,stroke:#fb7185,color:#fce7f3
+    style Output fill:#1a0a14,stroke:#f9a8d4,color:#fce7f3
+```
+
+### Full Stack Architecture
+
+```mermaid
+graph TB
+    subgraph Frontend["🎨 Frontend — Next.js 15"]
+        Pages["App Router Pages<br/>/chat /history /progress<br/>/catalog /onboarding /login"]
+        UI["shadcn/ui Components<br/>Chat / Analysis / Tracking<br/>Aurora Background"]
+        Auth["Google OAuth Login<br/>Firebase Auth"]
+    end
+
+    subgraph AI["🤖 AI Layer — Genkit"]
+        Flows["AI Flows<br/>Diagnosis / Nutrition<br/>Anti-aging / Comparison"]
+        Schemas["Zod Schemas<br/>Structured Output"]
+        Voice["Voice Input<br/>TTS Flow"]
+    end
+
+    subgraph Backend["⚙️ Backend Services"]
+        API["Next.js API Routes<br/>/api/webhook/stripe"]
+        Middleware["Auth Middleware<br/>Route Protection"]
+    end
+
+    subgraph Firebase["🔥 Firebase"]
+        FirebaseAuth["Firebase Auth<br/>Google Sign-In"]
+        Firestore["Firestore<br/>User Data + History"]
+        Storage["Firebase Storage<br/>Image Uploads"]
+    end
+
+    subgraph Payments["💳 Stripe"]
+        Webhook["Webhook Handler<br/>Subscription Events"]
+    end
+
+    Pages --> AI
+    Pages --> Auth
+    Auth --> FirebaseAuth
+    Flows --> Schemas
+    Pages --> API
+    API --> Webhook
+    API --> Firestore
+    Pages --> Storage
+    Middleware --> FirebaseAuth
+
+    style Frontend fill:#1a0a14,stroke:#f9a8d4,color:#fce7f3
+    style AI fill:#2d1428,stroke:#fb7185,color:#fce7f3
+    style Backend fill:#401e3c,stroke:#f9a8d4,color:#fce7f3
+    style Firebase fill:#1a0a14,stroke:#fb7185,color:#fce7f3
+    style Payments fill:#2d1428,stroke:#f9a8d4,color:#fce7f3
+```
+
+### Health Tracking Timeline
+
+```mermaid
+flowchart LR
+    subgraph Track["📅 Tracking Entry"]
+        A[Log Skin Check] --> B[Upload Photo]
+        B --> C[AI Analysis Run]
+        C --> D[Save to History]
+    end
+
+    subgraph Compare["📊 Comparison"]
+        D --> E[Compare with Previous<br/>Week-over-Week"]
+        E --> F[Detect Changes<br/>Improvement / Worsening]
+        F --> G[Trigger Pattern<br/>Identification]
+    end
+
+    subgraph Insights["💡 Insights"]
+        G --> H[Trigger Correlation<br/>Diet / Weather / Stress]
+        H --> I[Medication Logging<br/>Treatment Effectiveness]
+        I --> J[Reminders<br/>Follow-up Checks<br/>Dermatologist Visits]
+    end
+
+    subgraph Progress["📈 Progress View"]
+        J --> K[Timeline Visualization<br/>Condition Journey]
+        K --> L[Health Dashboard<br/>Trends + Scores]
+    end
+
+    style Track fill:#1a0a14,stroke:#f9a8d4,color:#fce7f3
+    style Compare fill:#2d1428,stroke:#fb7185,color:#fce7f3
+    style Insights fill:#401e3c,stroke:#f9a8d4,color:#fce7f3
+    style Progress fill:#2d1428,stroke:#fb7185,color:#fce7f3
+```
+
+> **Implementation Note:** GlowPilot has the most complete implementation among these projects — the Next.js frontend, Genkit AI flows, Firebase integration, and chat system are all functional. However, the AI analysis is educational only and should never replace professional dermatological care.
+
+---
+
 ## Contributing
 
 We welcome contributions, especially in:
