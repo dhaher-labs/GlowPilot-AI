@@ -72,7 +72,7 @@
     "@types/wav": "^1.0.3",
     "@vitejs/plugin-react": "^5.0.0",
     "@vitest/ui": "^3.2.4",
-    "genkit-cli": "^1.16.0",
+    "genkit-cli": "^1.37.0",
     "jsdom": "^26.1.0",
     "postcss": "^8",
     "tailwindcss": "^4.1.11",
